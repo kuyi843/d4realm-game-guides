@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Forza Horizon 6 Tuning Calculator — Springs, ARBs &amp; Damping Formula | D4Realm</title>
+  <meta name="description" content="Free interactive Forza Horizon 6 tuning calculator by D4Realm. Compute baseline Anti-Roll Bars, Springs, Rebound, and Bump stiffness from front weight distribution in seconds." />
+  <style>
+    :root { --bg:#090b12; --card:#121624; --border:rgba(255,255,255,.1); --text:#eef2ff; --muted:#9ca3af; --accent:#7c3aed; --cyan:#38bdf8; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    .wrap { max-width:920px; margin:0 auto; padding:32px 20px 64px; }
+    header { border-bottom:1px solid var(--border); padding-bottom:20px; margin-bottom:24px; }
+    .badge { display:inline-block; font-size:12px; font-weight:600; padding:3px 10px; border-radius:999px; background:rgba(124,58,237,.2); color:#c4b5fd; margin-bottom:8px; }
+    h1 { margin:0 0 8px; font-size:28px; color:#fff; }
+    h2 { margin:0 0 12px; font-size:19px; color:#fff; }
+    p { margin:0 0 12px; color:var(--muted); }
+    a { color:#a78bfa; text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:20px 22px; margin-bottom:18px; }
+    .inputs { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:12px; margin-bottom:16px; }
+    label { display:block; font-size:12px; color:#cbd5e1; margin-bottom:4px; }
+    input, select { width:100%; padding:9px 10px; border-radius:8px; border:1px solid var(--border); background:#0b0e18; color:#fff; font-size:14px; }
+    table { width:100%; border-collapse:collapse; font-size:14px; }
+    th, td { padding:9px 10px; border-bottom:1px solid var(--border); text-align:left; }
+    th { color:#cbd5e1; font-weight:600; }
+    .num { font-family:ui-monospace,Consolas,monospace; color:var(--cyan); font-weight:700; }
+    .cta { display:inline-block; padding:9px 16px; border-radius:8px; background:var(--accent); color:#fff; font-weight:600; font-size:14px; }
+    .cta:hover { text-decoration:none; opacity:.92; }
+    .grid2 { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; }
+    footer { margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <span class="badge">Free Forza Horizon 6 Tool · By D4Realm</span>
+      <h1>Forza Horizon 6 Suspension &amp; ARB Tuning Calculator</h1>
+      <p>Enter your car's front weight percentage and slider min/max bounds to compute balanced baseline Anti-Roll Bars, Springs, Rebound, and Bump stiffness for S1/S2 road or drift builds. Full setup theory in our <a href="https://d4realm.games/blog/forza-horizon/complete-tuning-guide">Complete Forza Horizon 6 Tuning Guide</a>.</p>
+      <a class="cta" href="https://d4realm.games/forza-horizon-boost">Explore Forza Horizon 6 Hub on D4Realm →</a>
+    </header>
+
+    <section class="card">
+      <h2>Interactive Baseline Calculator</h2>
+      <div class="inputs">
+        <div>
+          <label for="fw">Front Weight (%)</label>
+          <input id="fw" type="number" min="35" max="70" step="1" value="53" />
+        </div>
+        <div>
+          <label for="drive">Build Type</label>
+          <select id="drive">
+            <option value="road">Road / Circuit (S1 / S2)</option>
+            <option value="dirt">Dirt / Rally</option>
+            <option value="drift">Drift</option>
+          </select>
+        </div>
+        <div>
+          <label for="spMin">Springs Min (lb/in)</label>
+          <input id="spMin" type="number" step="1" value="320" />
+        </div>
+        <div>
+          <label for="spMax">Springs Max (lb/in)</label>
+          <input id="spMax" type="number" step="1" value="1450" />
+        </div>
+        <div>
+          <label for="rbMin">Rebound Min</label>
+          <input id="rbMin" type="number" step="0.1" value="3.0" />
+        </div>
+        <div>
+          <label for="rbMax">Rebound Max</label>
+          <input id="rbMax" type="number" step="0.1" value="20.0" />
+        </div>
+      </div>
+
+      <table>
+        <thead>
+          <tr><th>Tuning Slider</th><th>Front Baseline</th><th>Rear Baseline</th><th>Notes</th></tr>
+        </thead>
+        <tbody id="out"></tbody>
+      </table>
+    </section>
+
+    <div class="grid2">
+      <section class="card">
+        <h2>Essential Forza Horizon 6 Guides</h2>
+        <ul>
+          <li><a href="https://d4realm.games/blog/forza-horizon/fh6-best-controller-settings">Best Controller Settings (+50% No-Assist Setup)</a></li>
+          <li><a href="https://d4realm.games/blog/forza-horizon/best-wheel-settings">Best Wheel &amp; Force Feedback Settings</a></li>
+          <li><a href="https://d4realm.games/blog/forza-horizon/how-to-farm-credits">How to Farm Credits Fast (CR/Hour Table)</a></li>
+          <li><a href="https://d4realm.games/blog/forza-horizon/how-to-get-super-wheelspins">How to Get Super Wheelspins</a></li>
+          <li><a href="https://d4realm.games/blog/forza-horizon/best-cars">Best Cars to Own in Forza Horizon 6</a></li>
+          <li><a href="https://d4realm.games/blog/forza-horizon/fastest-cars">Fastest Cars by Class (S1 / S2 / X)</a></li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Forza Horizon 6 Services &amp; Progression</h2>
+        <p>Short on grind time for seasonal cars or Festival Playlist rewards?</p>
+        <ul>
+          <li><a href="https://d4realm.games/forza-horizon-boost">All Forza Horizon 6 Services</a></li>
+          <li><a href="https://d4realm.games/forza-horizon-boost/products/credits-10506">Forza Horizon 6 Credits</a></li>
+          <li><a href="https://d4realm.games/forza-horizon-boost/products/super-wheel-spins-10491">Super Wheel Spins</a></li>
+          <li><a href="https://d4realm.games/forza-horizon-boost/products/cars-10527">Forza Horizon 6 Rare Cars</a></li>
+          <li><a href="https://d4realm.games/forza-horizon-boost/products/wristbands-10505">Gold Wristbands Progression</a></li>
+        </ul>
+      </section>
+    </div>
+
+    <footer>
+      Built by <a href="https://d4realm.games/">D4Realm</a> · <a href="https://d4realm.games/blog">All Gaming Guides</a> · <a href="https://github.com/kuyi843/d4realm-game-guides">GitHub Repository</a>
+    </footer>
+  </div>
+
+  <script>
+    function calc() {
+      const fw = Math.min(70, Math.max(35, Number(document.getElementById('fw').value) || 53)) / 100;
+      const rw = 1 - fw;
+      const mode = document.getElementById('drive').value;
+      const spMin = Number(document.getElementById('spMin').value) || 320;
+      const spMax = Number(document.getElementById('spMax').value) || 1450;
+      const rbMin = Number(document.getElementById('rbMin').value) || 3;
+      const rbMax = Number(document.getElementById('rbMax').value) || 20;
+
+      const springScale = mode === 'dirt' ? 0.65 : mode === 'drift' ? 0.85 : 1.0;
+      const arbF = (65 - 1) * fw + 1;
+      const arbR = (65 - 1) * rw + 1;
+      const spF = ((spMax - spMin) * fw + spMin) * springScale;
+      const spR = ((spMax - spMin) * rw + spMin) * springScale;
+      const rbF = (rbMax - rbMin) * fw + rbMin;
+      const rbR = (rbMax - rbMin) * rw + rbMin;
+      const bumpRatio = mode === 'dirt' ? 0.5 : 0.6;
+      const tire = mode === 'dirt' ? ['24.0 PSI', '24.0 PSI'] : mode === 'drift' ? ['32.0 PSI', '26.5 PSI'] : ['28.5 PSI', '28.0 PSI'];
+      const camber = mode === 'drift' ? ['-4.5°', '-0.5°'] : mode === 'dirt' ? ['-1.0°', '-0.6°'] : ['-1.5°', '-1.0°'];
+
+      const rows = [
+        ['Tire Pressure (Cold)', tire[0], tire[1], 'Target ~32–33 PSI warm on tarmac'],
+        ['Anti-Roll Bars (1–65)', arbF.toFixed(1), arbR.toFixed(1), 'Soften front to cure understeer'],
+        ['Springs (lb/in)', spF.toFixed(0), spR.toFixed(0), mode === 'dirt' ? 'Softer for jumps & gravel' : 'Balanced weight-scaled stiffness'],
+        ['Rebound Stiffness', rbF.toFixed(1), rbR.toFixed(1), 'Controls weight transfer speed'],
+        ['Bump Stiffness', (rbF * bumpRatio).toFixed(1), (rbR * bumpRatio).toFixed(1), `${Math.round(bumpRatio * 100)}% of Rebound baseline`],
+        ['Camber', camber[0], camber[1], 'Mid-corner contact patch'],
+      ];
+      document.getElementById('out').innerHTML = rows.map(
+        ([k, f, r, n]) => `<tr><td>${k}</td><td class="num">${f}</td><td class="num">${r}</td><td>${n}</td></tr>`
+      ).join('');
+    }
+    ['fw', 'drive', 'spMin', 'spMax', 'rbMin', 'rbMax'].forEach((id) => {
+      document.getElementById(id).addEventListener('input', calc);
+      document.getElementById(id).addEventListener('change', calc);
+    });
+    calc();
+  </script>
+</body>
+</html>
