@@ -15,18 +15,43 @@ Curated strategy notes, settings tables, and quick-reference links maintained by
 - [GTA 6 Wanted System Guide](https://d4realm.games/blog/gta6/wanted-system-guide)
 
 ### Forza Horizon 6
+- [Forza Horizon 6 Boost & Progression Hub](https://d4realm.games/forza-horizon-boost)
 - [Forza Horizon 6 Best Cars: Top Vehicles to Own](https://d4realm.games/blog/forza-horizon/best-cars)
 - [Forza Horizon 6 Best Controller Settings](https://d4realm.games/blog/forza-horizon/fh6-best-controller-settings)
 - [Forza Horizon 6 Best Wheel Settings](https://d4realm.games/blog/forza-horizon/best-wheel-settings)
 - [Forza Horizon 6 Complete Tuning Guide](https://d4realm.games/blog/forza-horizon/complete-tuning-guide)
 - [Forza Horizon 6 How to Farm Credits](https://d4realm.games/blog/forza-horizon/how-to-farm-credits)
 
-### ARC Raiders, Diablo 4, Path of Exile 2 & WoW
+### Call of Duty, ARC Raiders, Diablo 4, Path of Exile 2 & WoW
+- [Call of Duty MW4 Camo Mastery Unlock Guide](https://d4realm.games/blog/call-of-duty/mw4-camo-mastery-unlock-guide)
 - [ARC Raiders Weapon Stencils Guide](https://d4realm.games/blog/arc-raiders/weapon-stencils-guide)
 - [ARC Raiders Outpost Guide](https://d4realm.games/blog/arc-raiders/outpost-guide)
 - [Diablo 4 War Plans Guide](https://d4realm.games/blog/diablo4/war-plans-guide)
 - [Path of Exile 2 Build Planner Guide](https://d4realm.games/blog/path-of-exile2/build-planner-guide)
 - [WoW Mythic+ Beginner Guide](https://d4realm.games/blog/wow/wow-mythic-plus-beginner-guide)
+
+---
+
+## Interactive Tools & Official Mirror Hubs
+
+### Interactive Forza Horizon 6 Calculators & Web Mirrors
+- [Forza Horizon 6 Suspension & ARB Tuning Calculator (Vercel)](https://forza-horizon-6-tuning-calculator.vercel.app/)
+- [Forza Horizon 6 Credit & Wheelspin Estimator (Netlify)](https://fh6-credit-estimator.netlify.app/)
+- [D4Realm Guides Mirror (Cloudflare Pages)](https://d4realm-guides.pages.dev/)
+- [Forza Horizon 6 Reference Hub (Google Sites)](https://sites.google.com/view/d4realm-forza-horizon-6)
+
+### Strategy Articles & Technical Breakdowns
+- [Forza Horizon 6 Complete Setup: PC Graphics, Tuning & Credit Route (WordPress.com)](https://d4realmguides.wordpress.com/2026/12/01/forza-horizon-6-complete-setup-pc-graphics-tuning-credit-route/)
+- [Forza Horizon 6 Beginner Progression & Credit Farming Route (Blogger)](https://d4realm-guides.blogspot.com/2026/11/forza-horizon-6-beginner-progression.html)
+- [Forza Horizon 6 Tuning Math: Springs, ARB & Deadzone Formulas (Dev.to)](https://dev.to/d4realm/forza-horizon-6-tuning-math-suspension-springs-arb-controller-deadzone-formulas-4m65)
+- [Forza Horizon 6 Credit Farming Breakdown (Medium)](https://medium.com/p/0ff6e89ec40c)
+- [D4Realm Gaming & Tuning Guides (Hashnode)](https://d4realm.hashnode.dev/)
+- [Forza Horizon 6 Tuning & Progression Reference (Telegraph)](https://telegra.ph/Forza-Horizon-6-Tuning-Credit-Farming--Progression-Reference-2026-12-01)
+- [Forza Horizon 6 Super Wheelspins & Fastest Cars Hub (Rentry)](https://rentry.co/d4realm-forza-horizon-6)
+
+### Official Profiles & Community Directories
+- [Linktree](https://linktr.ee/h2067424036) · [Substack](https://substack.com/@d4realm) · [Gravatar](https://gravatar.com/h2067424036) · [About.me](https://about.me/d4realm) · [Tumblr](https://www.tumblr.com/d4realm)
+- [Kick](https://kick.com/d4realm/about) · [Twitch](https://www.twitch.tv/kuyi233/about) · [Product Hunt](https://www.producthunt.com/@d4realm) · [SaaSHub](https://www.saashub.com/d4realm) · [AlternativeTo](https://alternativeto.net/software/d4realm/) · [Pinterest](https://www.pinterest.com/h2067424036/)
 
 ---
 
