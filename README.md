@@ -21,9 +21,20 @@ Curated strategy notes, settings tables, and quick-reference links maintained by
 - [Forza Horizon 6 Best Wheel Settings](https://d4realm.games/blog/forza-horizon/best-wheel-settings)
 - [Forza Horizon 6 Complete Tuning Guide](https://d4realm.games/blog/forza-horizon/complete-tuning-guide)
 - [Forza Horizon 6 How to Farm Credits](https://d4realm.games/blog/forza-horizon/how-to-farm-credits)
+- [Forza Horizon 6 Car Mastery & Skill Points Guide](https://d4realm.games/blog/forza-horizon/forza-horizon-6-car-mastery-skill-points-guide)
+- [Forza Horizon 6 Japan Map Exploration Guide](https://d4realm.games/blog/forza-horizon/forza-horizon-6-japan-map-exploration-guide)
+- [Forza Horizon 6 Error Codes & Loading Fixes](https://d4realm.games/blog/forza-horizon/forza-horizon-6-error-codes-loading-fixes-guide)
+- [Forza Horizon 6 Touge Drift & Steam Deck Settings](https://d4realm.games/blog/forza-horizon/forza-horizon-6-touge-drift-steam-deck-guide)
 
-### Call of Duty, ARC Raiders, Diablo 4, Path of Exile 2 & WoW
+### Call of Duty (Black Ops 7 & MW4)
+- [Call of Duty: Black Ops 7 Hub](https://d4realm.games/call-of-duty-boost/black-ops-7)
+- [Black Ops 7 Best Meta Loadouts & Build Codes](https://d4realm.games/blog/call-of-duty/black-ops-7-best-meta-loadouts-guide)
+- [Black Ops 7 Camo Mastery Unlock Guide](https://d4realm.games/blog/call-of-duty/black-ops-7-camo-mastery-guide)
+- [Black Ops 7 Calling Cards & Dark Ops Guide](https://d4realm.games/blog/call-of-duty/black-ops-7-calling-cards-dark-ops-guide)
+- [Black Ops 7 Zombies Easter Egg & Boss Rush Guide](https://d4realm.games/blog/call-of-duty/black-ops-7-zombies-easter-egg-boss-rush-guide)
 - [Call of Duty MW4 Camo Mastery Unlock Guide](https://d4realm.games/blog/call-of-duty/mw4-camo-mastery-unlock-guide)
+
+### ARC Raiders, Diablo 4, Path of Exile 2 & WoW
 - [ARC Raiders Weapon Stencils Guide](https://d4realm.games/blog/arc-raiders/weapon-stencils-guide)
 - [ARC Raiders Outpost Guide](https://d4realm.games/blog/arc-raiders/outpost-guide)
 - [Diablo 4 War Plans Guide](https://d4realm.games/blog/diablo4/war-plans-guide)
@@ -41,6 +52,7 @@ Curated strategy notes, settings tables, and quick-reference links maintained by
 - [Forza Horizon 6 Reference Hub (Google Sites)](https://sites.google.com/view/d4realm-forza-horizon-6)
 
 ### Strategy Articles & Technical Breakdowns
+- [Black Ops 7 Best Meta Loadouts & Build Codes (Steam Community Guide)](https://steamcommunity.com/sharedfiles/filedetails/?id=3849960267)
 - [Forza Horizon 6 Complete Setup: PC Graphics, Tuning & Credit Route (WordPress.com)](https://d4realmguides.wordpress.com/2026/12/01/forza-horizon-6-complete-setup-pc-graphics-tuning-credit-route/)
 - [Forza Horizon 6 Beginner Progression & Credit Farming Route (Blogger)](https://d4realm-guides.blogspot.com/2026/11/forza-horizon-6-beginner-progression.html)
 - [Forza Horizon 6 Tuning Math: Springs, ARB & Deadzone Formulas (Dev.to)](https://dev.to/d4realm/forza-horizon-6-tuning-math-suspension-springs-arb-controller-deadzone-formulas-4m65)
