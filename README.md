@@ -56,6 +56,7 @@ Curated strategy notes, settings tables, and quick-reference links maintained by
 - [Forza Horizon 6 Reference Hub (Google Sites)](https://sites.google.com/view/d4realm-forza-horizon-6)
 
 ### Strategy Articles & Technical Breakdowns
+- [Destiny 2 Trials of Osiris 7-0 Flawless & Lighthouse Guide (Steam Community Guide)](https://steamcommunity.com/sharedfiles/filedetails/?id=3850106346)
 - [Black Ops 7 Best Meta Loadouts & Build Codes (Steam Community Guide)](https://steamcommunity.com/sharedfiles/filedetails/?id=3849960267)
 - [Forza Horizon 6 Complete Setup: PC Graphics, Tuning & Credit Route (WordPress.com)](https://d4realmguides.wordpress.com/2026/12/01/forza-horizon-6-complete-setup-pc-graphics-tuning-credit-route/)
 - [Forza Horizon 6 Beginner Progression & Credit Farming Route (Blogger)](https://d4realm-guides.blogspot.com/2026/11/forza-horizon-6-beginner-progression.html)
