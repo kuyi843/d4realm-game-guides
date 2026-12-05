@@ -16,6 +16,7 @@ Curated strategy notes, settings tables, and quick-reference links maintained by
 
 ### Forza Horizon 6
 - [Forza Horizon 6 Boost & Progression Hub](https://d4realm.games/forza-horizon-boost)
+- [Forza Horizon 6 Anti-Cheat & Ban Wave Guide](https://d4realm.games/blog/forza-horizon/forza-horizon-6-anti-cheat-ban-wave-guide)
 - [Forza Horizon 6 Best Cars: Top Vehicles to Own](https://d4realm.games/blog/forza-horizon/best-cars)
 - [Forza Horizon 6 Best Controller Settings](https://d4realm.games/blog/forza-horizon/fh6-best-controller-settings)
 - [Forza Horizon 6 Best Wheel Settings](https://d4realm.games/blog/forza-horizon/best-wheel-settings)
