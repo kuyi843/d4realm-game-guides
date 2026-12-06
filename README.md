@@ -7,6 +7,10 @@ Curated strategy notes, settings tables, and quick-reference links maintained by
 ## Featured Guides
 
 ### GTA 6
+- [GTA 6 Platinum Trophy Guide ("Vice Got a Price!" & Missable Warning)](https://d4realm.games/blog/gta-6/gta-6-platinum-trophy-guide)
+- [GTA 6 100% Completion Checklist ("A Long Road")](https://d4realm.games/blog/gta-6/gta-6-100-percent-completion-checklist)
+- [GTA 6 Story Missions & Chapters: All 91 Missions & Save Guide](https://d4realm.games/blog/gta-6/gta-6-story-missions-chapters-save-guide)
+- [GTA 6 Collectibles & Shooting Range Gold Medals Guide](https://d4realm.games/blog/gta-6/gta-6-collectibles-shooting-range-gold-guide)
 - [GTA 6 Map Guide (Leonida Regions & Key Locations)](https://d4realm.games/blog/gta6/gta-6-map-guide)
 - [GTA 6 Best Cars: Fastest, Sports & Off-Road Picks](https://d4realm.games/blog/gta6/top-cars)
 - [GTA 6 All Cheat Codes Reference](https://d4realm.games/blog/gta6/all-cheat-codes)
