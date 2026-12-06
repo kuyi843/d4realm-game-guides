@@ -36,15 +36,19 @@ Curated strategy notes, settings tables, and quick-reference links maintained by
 - [Call of Duty MW4 Camo Mastery Unlock Guide](https://d4realm.games/blog/call-of-duty/mw4-camo-mastery-unlock-guide)
 
 ### ARC Raiders, Diablo 4, Path of Exile 2, Destiny 2 & WoW
+- [WoW Midnight Season 1 Mythic+ & Dawncrest Gearing Guide](https://d4realm.games/blog/wow/wow-midnight-season-1-mythic-plus-gearing-guide)
 - [WoW Achievements Boost Hub](https://d4realm.games/wow-boost/achievements)
 - [WoW Meta-Achievements & Mount Rewards Guide](https://d4realm.games/blog/wow/wow-meta-achievements-mount-rewards-guide)
 - [WoW Mythic+ Beginner Guide](https://d4realm.games/blog/wow/wow-mythic-plus-beginner-guide)
+- [Destiny 2 Renegades & Edge of Fate Gear Tiering Guide](https://d4realm.games/blog/destiny/destiny-2-renegades-gear-tiering-armor-3-meta-guide)
 - [Destiny 2 Flawless Trials of Osiris 7-0 Guide](https://d4realm.games/blog/destiny/destiny-2-trials-of-osiris-flawless-lighthouse-guide)
 - [Destiny 2 Boost & Trials Hub](https://d4realm.games/destiny-boost)
+- [Diablo 4 Lord of Hatred Endgame Meta Builds Guide](https://d4realm.games/blog/diablo4/diablo-4-lord-of-hatred-endgame-meta-builds-guide)
+- [Diablo 4 War Plans Guide](https://d4realm.games/blog/diablo4/war-plans-guide)
+- [Path of Exile 2 Endgame Atlas & Currency Farming Guide](https://d4realm.games/blog/path-of-exile2/poe-2-endgame-atlas-currency-farming-meta-guide)
+- [Path of Exile 2 Build Planner Guide](https://d4realm.games/blog/path-of-exile2/build-planner-guide)
 - [ARC Raiders Weapon Stencils Guide](https://d4realm.games/blog/arc-raiders/weapon-stencils-guide)
 - [ARC Raiders Outpost Guide](https://d4realm.games/blog/arc-raiders/outpost-guide)
-- [Diablo 4 War Plans Guide](https://d4realm.games/blog/diablo4/war-plans-guide)
-- [Path of Exile 2 Build Planner Guide](https://d4realm.games/blog/path-of-exile2/build-planner-guide)
 
 ---
 
