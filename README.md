@@ -88,3 +88,7 @@ Curated strategy notes, settings tables, and quick-reference links maintained by
 - Website: https://d4realm.games
 - All Games: https://d4realm.games/games
 - Guides Blog: https://d4realm.games/blog
+### Video Guides & Social Channels
+- [Testing 30 CRAZY GTA 6 Myths in 5 Minutes (YouTube)](https://youtu.be/plBg5zmolt4)
+- [D4Realm Gaming Channel (YouTube)](https://www.youtube.com/channel/UCeKv6MzwvUNBVyySfSh5Tog)
+- [D4Realm Updates & Clips (X / Twitter)](https://x.com/BestCCpw)
