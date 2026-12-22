@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Forza Horizon 6 Credits &amp; Super Wheelspin Calculator (2026) | D4Realm</title>
+  <meta name="description" content="Free interactive Forza Horizon 6 Credits, XP, Skill Points, and Super Wheelspin farming calculator and cheat sheet by D4Realm." />
+  <style>
+    :root { --bg: #0b0f17; --card: #131a27; --border: #233047; --accent: #f5c518; --text: #edf2f7; --muted: #94a3b8; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    .wrap { max-width: 880px; margin: 0 auto; padding: 36px 20px 64px; }
+    header { margin-bottom: 28px; }
+    h1 { font-size: 2rem; margin: 0 0 8px; }
+    .badge { display: inline-block; background: rgba(245,197,24,.15); color: var(--accent); border: 1px solid rgba(245,197,24,.4); padding: 3px 10px; border-radius: 999px; font-size: 0.8rem; font-weight: 700; margin-bottom: 10px; }
+    p.lead { color: var(--muted); margin: 0; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 22px; margin-bottom: 20px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; }
+    label { display: block; font-size: 0.85rem; color: var(--muted); margin-bottom: 6px; }
+    select, input { width: 100%; padding: 10px 12px; border-radius: 8px; border: 1px solid var(--border); background: #0d1320; color: var(--text); font-size: 0.95rem; }
+    .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin-top: 18px; }
+    .stat { background: #0d1320; border: 1px solid var(--border); border-radius: 10px; padding: 14px; }
+    .stat .k { font-size: 0.78rem; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+    .stat .v { font-size: 1.45rem; font-weight: 800; color: var(--accent); margin-top: 4px; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+    th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--border); }
+    th { color: var(--muted); font-weight: 600; }
+    .cta { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; }
+    a.btn { display: inline-block; background: var(--accent); color: #111; font-weight: 800; text-decoration: none; padding: 10px 18px; border-radius: 8px; }
+    a.link { color: var(--accent); text-decoration: none; }
+    a.link:hover { text-decoration: underline; }
+    footer { color: var(--muted); font-size: 0.85rem; margin-top: 28px; text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <span class="badge">FORZA HORIZON 6 · 2026 TOOL</span>
+      <h1>FH6 Credits, XP &amp; Super Wheelspin Calculator</h1>
+      <p class="lead">Estimate your real hourly payout across the 4 fastest Forza Horizon 6 farming methods in Japan. Built and maintained by <a class="link" href="https://d4realm.games" target="_blank" rel="noopener">D4Realm</a>.</p>
+    </header>
+
+    <section class="card">
+      <div class="grid">
+        <div>
+          <label for="method">Farming Method</label>
+          <select id="method">
+            <option value="race">Method 1: 240K/min Highway Sprint Race</option>
+            <option value="afk">Method 2: Hands-Free AFK Circuit Loop</option>
+            <option value="sp">Method 3: 10 SP/min Skill Point Farm</option>
+            <option value="sws">Method 4: Car Mastery Super Wheelspin Loop</option>
+          </select>
+        </div>
+        <div>
+          <label for="hours">Session Duration (Hours)</label>
+          <input id="hours" type="number" min="0.5" max="24" step="0.5" value="2" />
+        </div>
+        <div>
+          <label for="vip">VIP 2x Credits Bonus</label>
+          <select id="vip">
+            <option value="1">Standard (1x)</option>
+            <option value="2">VIP Pass (2x Credits)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><div class="k">Estimated Credits</div><div class="v" id="outCr">28,800,000 CR</div></div>
+        <div class="stat"><div class="k">Estimated XP</div><div class="v" id="outXp">420,000 XP</div></div>
+        <div class="stat"><div class="k">Skill Points</div><div class="v" id="outSp">360 SP</div></div>
+        <div class="stat"><div class="k">Super Wheelspins</div><div class="v" id="outSws">8 Spins</div></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 style="margin-top:0;font-size:1.2rem;">Quick Method Comparison</h2>
+      <table>
+        <thead>
+          <tr><th>Method</th><th>Base CR / Hr</th><th>Skill Pts / Hr</th><th>Playstyle</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>1. Highway Credits &amp; XP Race</td><td>14,400,000 CR</td><td>180 SP</td><td>Active</td></tr>
+          <tr><td>2. Hands-Free AFK Loop</td><td>4,800,000 CR</td><td>95 SP</td><td>AFK</td></tr>
+          <tr><td>3. Drift Skill Point Farm</td><td>2,100,000 CR</td><td>600 SP</td><td>Active</td></tr>
+          <tr><td>4. Car Mastery Wheelspin Loop</td><td>3,500,000 CR+</td><td>Uses SP</td><td>Semi-AFK</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card cta">
+      <div>
+        <strong>Want to skip the 40-hour grind?</strong><br />
+        <span style="color:var(--muted);font-size:0.9rem;">Explore verified FH6 Credits, Super Wheelspins, Car Mastery &amp; 140+ game guides on D4Realm.</span>
+      </div>
+      <a class="btn" href="https://d4realm.games" target="_blank" rel="noopener">Visit D4Realm.games →</a>
+    </section>
+
+    <footer>
+      <a class="link" href="https://d4realm.games">D4Realm Home</a> ·
+      <a class="link" href="https://d4realm.games/blog">FH6 &amp; GTA 6 Guides</a> ·
+      <a class="link" href="https://youtu.be/9LnV8UGP5Cs">YouTube Video Guide</a>
+    </footer>
+  </div>
+
+  <script>
+    const RATES = {
+      race: { cr: 14400000, xp: 210000, sp: 180, sws: 4 },
+      afk:  { cr: 4800000,  xp: 120000, sp: 95,  sws: 2 },
+      sp:   { cr: 2100000,  xp: 90000,  sp: 600, sws: 12 },
+      sws:  { cr: 3500000,  xp: 60000,  sp: 0,   sws: 16 }
+    };
+    function recalc() {
+      const m = RATES[document.getElementById("method").value];
+      const h = Math.max(0.5, parseFloat(document.getElementById("hours").value) || 1);
+      const vip = parseFloat(document.getElementById("vip").value) || 1;
+      document.getElementById("outCr").textContent = Math.round(m.cr * h * vip).toLocaleString() + " CR";
+      document.getElementById("outXp").textContent = Math.round(m.xp * h).toLocaleString() + " XP";
+      document.getElementById("outSp").textContent = Math.round(m.sp * h).toLocaleString() + " SP";
+      document.getElementById("outSws").textContent = Math.round(m.sws * h) + " Spins";
+    }
+    ["method", "hours", "vip"].forEach(id => document.getElementById(id).addEventListener("input", recalc));
+    recalc();
+  </script>
+</body>
+</html>
